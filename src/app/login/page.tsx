@@ -30,7 +30,7 @@ export default function LoginPage() {
     <div className="min-h-screen flex items-center justify-center px-4">
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
-          <h1 className="text-2xl font-semibold tracking-tight">Maquila</h1>
+          <h1 className="text-2xl font-semibold tracking-tight">STMA - Lunch</h1>
           <p className="text-sm text-ink/60 mt-1">Inicia sesión para continuar</p>
         </div>
         <form onSubmit={onSubmit} className="card card-body space-y-4">

@@ -1,4 +1,4 @@
-# Maquila — Sistema de gestión
+# STMA - Lunch — Sistema de gestión
 
 Sistema interno para gestión de maquila de papel (servilletas lunch). Multi-tenant por empresa cliente, con tres roles: admin, bodega y cliente.
 

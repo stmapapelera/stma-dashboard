@@ -12,7 +12,7 @@ export default async function ClienteLayout({
     <div className="flex">
       <aside className="w-56 shrink-0 border-r border-ink/10 bg-white min-h-screen flex flex-col">
         <div className="px-4 py-4 border-b border-ink/10">
-          <div className="text-base font-semibold tracking-tight">Maquila</div>
+          <div className="text-base font-semibold tracking-tight">STMA - Lunch</div>
           <div className="text-xs text-ink/50 mt-0.5">Portal cliente</div>
         </div>
         <nav className="flex-1 px-2 py-3 space-y-0.5">
